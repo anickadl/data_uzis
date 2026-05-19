@@ -50,8 +50,6 @@ Před samotnou analýzou byla provedena základní datová příprava:
 - kontrola datových typů,
 - propojení hlavní datové sady s číselníky,
 - kontrola chybějících hodnot,
-- kontrola konzistence kategorií,
-- vytvoření datumového atributu z proměnných `rok` a `mesic`,
 - vytvoření odvozených ukazatelů.
 
 V rámci analýzy byly vytvořeny následující metriky:
